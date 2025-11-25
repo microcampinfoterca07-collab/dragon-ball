@@ -1,0 +1,112 @@
+/* ===========================
+      ESTILO GERAL DO SITE
+=========================== */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f5a623; /* Laranja Dragon Ball */
+    color: #0a2a66; /* Azul escuro */
+}
+
+header {
+    background: #0a2a66;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+nav {
+    background: #07308f;
+    padding: 12px;
+    text-align: center;
+    box-shadow: 0 4px 6px #0003;
+}
+
+nav a {
+    color: white;
+    margin: 0 20px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffe066;
+}
+
+section {
+    padding: 25px;
+    max-width: 900px;
+    background: #ffffffd8;
+    border-radius: 10px;
+    margin: 25px auto;
+    box-shadow: 0 3px 6px #0003;
+}
+
+footer {
+    background: #0a2a66;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+    border-top: 4px solid #ffe066;
+    font-size: 15px;
+}
+
+h1, h2, h3 {
+    color: #07308f;
+}
+
+
+/* ===========================
+      PERSONAGENS – GRID
+=========================== */
+
+.character-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.character-card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    border: 3px solid #f5a623;
+    transition: 0.35s;
+    cursor: pointer;
+    box-shadow: 0 0 10px #0002;
+}
+
+/* Hover com movimento e brilho */
+.character-card:hover {
+    transform: scale(1.1) rotate(-2deg);
+    box-shadow: 0 0 25px #ffe066, 0 0 50px #ffe066 inset;
+}
+
+
+/* ===========================
+        AURA ANIMADA
+=========================== */
+
+@keyframes aura {
+    0% {
+        box-shadow: 0 0 12px #ffe066;
+    }
+    50% {
+        box-shadow: 0 0 28px #fff59e;
+    }
+    100% {
+        box-shadow: 0 0 12px #ffe066;
+    }
+}
+
+.aura {
+    animation: aura 2s infinite;
+}
